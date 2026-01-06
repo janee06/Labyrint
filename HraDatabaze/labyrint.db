@@ -1,0 +1,5 @@
+﻿CREATE TABLE Wins (
+    Id INTEGER PRIMARY KEY AUTOINCREMENT,
+    TimeInSeconds INTEGER,
+    PlayedAt TEXT
+);
